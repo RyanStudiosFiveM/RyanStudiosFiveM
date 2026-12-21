@@ -30,9 +30,9 @@ I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and M
 - 💬 Support, updates and sneak peeks in the **[Discord](https://discord.gg/FNfT4tqDbv)**
 
 </td>
-<td width="42%" valign="top" align="center">
+<td width="42%" valign="middle" align="center">
 
-<a href="https://discord.gg/FNfT4tqDbv"><img src="https://invidget.switchblade.xyz/FNfT4tqDbv?theme=dark" alt="Join the Ryan Studios Discord" width="100%"></a>
+<a href="https://discord.gg/FNfT4tqDbv"><img src="./assets/discord-card.svg" alt="Join the Ryan Studios Discord" width="100%"></a>
 
 </td>
 </tr>
@@ -78,14 +78,8 @@ I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and M
 
 <img src="https://skillicons.dev/icons?i=lua,js,html,css,mysql,blender,vercel,git,github,vscode&theme=dark" alt="Lua, JavaScript, HTML, CSS, MySQL, Blender, Vercel, Git, GitHub, VS Code">
 
-<br><br>
 
-<img src="https://img.shields.io/badge/Qbox-0d0d0d?style=for-the-badge&logoColor=F5C44F&color=0d0d0d&labelColor=0d0d0d" alt="Qbox">
-<img src="https://img.shields.io/badge/QBCore-0d0d0d?style=for-the-badge" alt="QBCore">
-<img src="https://img.shields.io/badge/ESX-0d0d0d?style=for-the-badge" alt="ESX">
-<img src="https://img.shields.io/badge/ox__lib-0d0d0d?style=for-the-badge" alt="ox_lib">
-<img src="https://img.shields.io/badge/ox__inventory-0d0d0d?style=for-the-badge" alt="ox_inventory">
-<img src="https://img.shields.io/badge/ox__target-0d0d0d?style=for-the-badge" alt="ox_target">
+<img src="https://img.shields.io/badge/%E2%97%86%20Qbox-F5C44F?style=for-the-badge" alt="Qbox"> <img src="https://img.shields.io/badge/%E2%97%86%20QBCore-F5C44F?style=for-the-badge" alt="QBCore"> <img src="https://img.shields.io/badge/%E2%97%86%20ESX-F5C44F?style=for-the-badge" alt="ESX"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__lib-F5C44F?style=for-the-badge" alt="ox_lib"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__inventory-F5C44F?style=for-the-badge" alt="ox_inventory"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__target-F5C44F?style=for-the-badge" alt="ox_target">
 
 </div>
 
@@ -93,11 +87,10 @@ I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and M
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lawin822&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=F5C44F&icon_color=F5C44F&text_color=c9d1d9&ring_color=F5C44F&rank_icon=github" height="170" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api?username=Lawin822&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=F5C44F&icon_color=F5C44F&text_color=c9d1d9&ring_color=F5C44F&rank_icon=github&custom_title=GitHub%20Stats" height="170" alt="GitHub stats">
 <img src="https://streak-stats.demolab.com/?user=Lawin822&hide_border=true&background=0D0D0D&ring=F5C44F&fire=F5C44F&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=F5C44F&sideLabels=F5C44F&dates=8B949E&stroke=1F1F1F" height="170" alt="GitHub streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lawin822&bg_color=0d0d0d&color=F5C44F&line=F5C44F&point=FFFFFF&area=true&area_color=F5C44F&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph">
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:F5C44F&height=120&section=footer&text=Built%20for%20Realism&fontColor=0d0d0d&fontSize=26&fontAlignY=72" width="100%" alt="Built for Realism">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:F5C44F,100:0d0d0d&height=120&section=footer&text=Built%20for%20Realism&fontColor=0d0d0d&fontSize=26&fontAlignY=72" width="100%" alt="Built for Realism">
