@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5C44F"/><stop offset=".5" stop-color="#3a2e12"/><stop offset="1" stop-color="#F5C44F"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="btn" x1="0" x2="1"><stop offset="0" stop-color="#F5C44F"/><stop offset="1" stop-color="#e0a52c"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="20%" cy="35%" r="60%"><stop offset="0" stop-color="#5865F2" stop-opacity=".35"/><stop offset="1" stop-color="#5865F2" stop-opacity="0"/></radialGradient>
+<clipPath id="bc"><rect x="32" y="146" width="396" height="46" rx="12"/></clipPath>
+</defs>
+<style>
+.t{font:800 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;letter-spacing:.5px}
+.s{font:600 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#9aa0aa;letter-spacing:2.5px}
+.m{font:500 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9}
+.b{font:800 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#0d0d0d;letter-spacing:3px}
+.dot{animation:p 1.8s ease-in-out infinite;transform-origin:404px 52px}
+@keyframes p{50%{opacity:.35;transform:scale(1.6)}}
+.logo{animation:f 3.5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-3px)}}
+</style>
+<rect x="1.5" y="1.5" width="457" height="217" rx="18" fill="#0d0d0d" stroke="url(#bd)" stroke-width="3"/>
+<rect x="3" y="3" width="454" height="214" rx="16" fill="url(#gl)"/>
+<g class="logo"><circle cx="70" cy="70" r="38" fill="#5865F2"/>
+<g transform="translate(50 50) scale(1.6667)"><path fill="#fff" d="M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.3 18.3 0 0 0-5.487 0 13 13 0 0 0-.617-1.25.08.08 0 0 0-.079-.037A19.7 19.7 0 0 0 3.677 4.37a.1.1 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.08.08 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13 13 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10 10 0 0 0 .372-.292.07.07 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.07.07 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.08.08 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.08.08 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03M8.02 15.33c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418m7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418"/></g></g>
+<text class="s" x="126" y="54">DISCORD COMMUNITY</text>
+<text class="t" x="126" y="84">Ryan Studios</text>
+<text class="m" x="126" y="110">Support · Updates · Sneak peeks</text>
+<circle class="dot" cx="404" cy="52" r="5" fill="#3ba55d"/>
+<circle cx="404" cy="52" r="5" fill="#3ba55d"/>
+<rect x="32" y="146" width="396" height="46" rx="12" fill="url(#btn)"/>
+<g clip-path="url(#bc)"><rect x="-120" y="146" width="110" height="46" fill="url(#sh)" transform="skewX(-20)">
+<animate attributeName="x" values="-140;520;520" keyTimes="0;.55;1" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<text class="b" x="230" y="175" text-anchor="middle">JOIN THE SERVER  →</text>
+</svg>
