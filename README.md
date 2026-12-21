@@ -66,12 +66,6 @@ I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and M
 </tr>
 </table>
 
-<div align="center">
-
-**🔒 In the works:** Realistic Vehicle Keys · Voice Muffle Immersion
-
-</div>
-
 <h2 align="center">✦ Tech stack ✦</h2>
 
 <div align="center">
