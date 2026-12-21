@@ -15,30 +15,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:F5C44F,100:0d0d0d&height=2&section=header" width="100%" alt="">
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<p align="center">
+<img src="./assets/about-card.svg" alt="About me: Ryan, founder and developer of Ryan Studios" width="49%">
+<a href="https://discord.gg/FNfT4tqDbv"><img src="./assets/discord-card.svg" alt="Join the Ryan Studios Discord" width="49%"></a>
+</p>
 
-### ✦ About me
-
-I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and MLOs that put roleplay first: systems that feel real in the player's hands, not another progress bar.
-
-- 🛠️ **Scripts & MLOs** for **Qbox**, **QBCore** and **ESX**
-- 🎯 Realism first, low resmon, config and bridges left open
-- 📚 Full documentation for every release on **[ryanstudios.dev/docs](https://ryanstudios.dev/docs)**
-- 🤝 Trusted by **LS Reality RP** and **Liberty City 2008**
-- 💬 Support, updates and sneak peeks in the **[Discord](https://discord.gg/FNfT4tqDbv)**
-
-</td>
-<td width="42%" valign="middle" align="center">
-
-<a href="https://discord.gg/FNfT4tqDbv"><img src="./assets/discord-card.svg" alt="Join the Ryan Studios Discord" width="100%"></a>
-
-</td>
-</tr>
-</table>
-
-<h2 align="center">✦ Releases ✦</h2>
+<h2 align="center">Releases</h2>
 
 <table>
 <tr>
@@ -66,18 +48,18 @@ I'm **Ryan**, the developer behind **Ryan Studios**. I build FiveM scripts and M
 </tr>
 </table>
 
-<h2 align="center">✦ Tech stack ✦</h2>
+<h2 align="center">Tech stack</h2>
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=lua,js,html,css,mysql,blender,vercel,git,github,vscode&theme=dark" alt="Lua, JavaScript, HTML, CSS, MySQL, Blender, Vercel, Git, GitHub, VS Code">
 
 
-<img src="https://img.shields.io/badge/%E2%97%86%20Qbox-F5C44F?style=for-the-badge" alt="Qbox"> <img src="https://img.shields.io/badge/%E2%97%86%20QBCore-F5C44F?style=for-the-badge" alt="QBCore"> <img src="https://img.shields.io/badge/%E2%97%86%20ESX-F5C44F?style=for-the-badge" alt="ESX"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__lib-F5C44F?style=for-the-badge" alt="ox_lib"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__inventory-F5C44F?style=for-the-badge" alt="ox_inventory"> <img src="https://img.shields.io/badge/%E2%97%86%20ox__target-F5C44F?style=for-the-badge" alt="ox_target">
+<img src="https://img.shields.io/badge/Qbox-F5C44F?style=for-the-badge" alt="Qbox"> <img src="https://img.shields.io/badge/QBCore-F5C44F?style=for-the-badge" alt="QBCore"> <img src="https://img.shields.io/badge/ESX-F5C44F?style=for-the-badge" alt="ESX"> <img src="https://img.shields.io/badge/ox__lib-F5C44F?style=for-the-badge" alt="ox_lib"> <img src="https://img.shields.io/badge/ox__inventory-F5C44F?style=for-the-badge" alt="ox_inventory"> <img src="https://img.shields.io/badge/ox__target-F5C44F?style=for-the-badge" alt="ox_target">
 
 </div>
 
-<h2 align="center">✦ GitHub activity ✦</h2>
+<h2 align="center">GitHub activity</h2>
 
 <div align="center">
 
