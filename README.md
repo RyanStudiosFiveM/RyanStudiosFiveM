@@ -9,7 +9,7 @@
 <a href="https://ryanstudios.dev/docs"><img src="https://img.shields.io/badge/DOCS-Read%20the%20docs-F5C44F?style=for-the-badge&labelColor=0d0d0d&logo=readthedocs&logoColor=F5C44F" alt="Docs"></a>
 <a href="https://ryanstudios.dev/scripts"><img src="https://img.shields.io/badge/STORE-All%20scripts-F5C44F?style=for-the-badge&labelColor=0d0d0d&logo=shopify&logoColor=F5C44F" alt="Store"></a>
 
-<img src="https://komarev.com/ghpvc/?username=Lawin822&label=PROFILE%20VIEWS&color=F5C44F&style=flat-square&labelColor=0d0d0d" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=RyanStudiosFiveM&label=PROFILE%20VIEWS&color=F5C44F&style=flat-square&labelColor=0d0d0d" alt="Profile views">
 
 </div>
 
@@ -63,8 +63,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lawin822&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=F5C44F&icon_color=F5C44F&text_color=c9d1d9&ring_color=F5C44F&rank_icon=github&custom_title=GitHub%20Stats" height="170" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com/?user=Lawin822&hide_border=true&background=0D0D0D&ring=F5C44F&fire=F5C44F&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=F5C44F&sideLabels=F5C44F&dates=8B949E&stroke=1F1F1F" height="170" alt="GitHub streak">
+<img src="https://github-readme-stats.vercel.app/api?username=RyanStudiosFiveM&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=F5C44F&icon_color=F5C44F&text_color=c9d1d9&ring_color=F5C44F&rank_icon=github&custom_title=GitHub%20Stats" height="170" alt="GitHub stats">
+<img src="https://streak-stats.demolab.com/?user=RyanStudiosFiveM&hide_border=true&background=0D0D0D&ring=F5C44F&fire=F5C44F&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=F5C44F&sideLabels=F5C44F&dates=8B949E&stroke=1F1F1F" height="170" alt="GitHub streak">
 
 
 </div>
